@@ -25,3 +25,5 @@ Démarrez Docker Engine ou Docker Desktop, puis utilisez les réglages de **Mon 
 Importez votre Compose dans [l’atelier Docker Tracer](https://autodocker.eu/essai/tracer/) pour travailler sur sa carte et sa configuration. Sa [version locale](https://github.com/caroneloham/docker-tracer) peut se connecter à une installation Docker existante.
 
 Pour les quotas et la configuration de l’essai, voir [la documentation technique](https://github.com/caroneloham/autodocker/blob/main/docs/Essai-public.md).
+
+En cas de problème, consultez le [guide de dépannage](https://github.com/caroneloham/autodocker/wiki/Depannage).

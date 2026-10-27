@@ -25,3 +25,5 @@ L’application est locale, à l’adresse `http://127.0.0.1:18743`. Utilisez l�
 Dans **Mon compte**, connectez votre moteur Docker et choisissez votre fournisseur d’IA. La génération manuelle reste disponible sans Docker et sans IA.
 
 Les comptes, projets et réglages restent dans le dossier extrait. Conservez ce dossier pour garder vos données. Les instructions propres au paquet sont dans son fichier **Lisez-moi.txt**.
+
+En cas de problème, consultez le [guide de dépannage](https://github.com/caroneloham/autodocker/wiki/Depannage).
